@@ -1,0 +1,180 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+
+body {
+    background-color: #FCE37C;
+    color: #1a1a1a;
+}
+
+.project-header {
+  padding: 20px 24px;
+}
+
+.back-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.back-home:hover {
+  text-decoration: underline;
+}
+
+
+section {
+    margin-bottom: 20px;
+    font-family: 'Agrave pro';
+    font-size: 1.2rem;
+}
+
+
+h1 {
+    font-family: 'Agrave pro';
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-family: 'Agrave pro';
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-family: 'Agrave pro';
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+h4 {
+    font-family: 'Agrave pro';
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+p {
+    font-family: 'Agrave pro';
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+.poster-grid {
+  display: grid;
+  /* Automatically fits as many 280px+ columns as will fit in the row */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px; /* Space between the posters */
+  max-width: 1100px; /* Keeps the grid from stretching too wide on large monitors */
+  margin: 0 auto; /* Centers the whole grid on the page */
+}
+
+.project-card {
+  text-align: center; /* Centers the title and description under each poster */
+}
+
+.poster-img {
+  width: 100%;          /* Fills the width of its grid column */
+  height: auto;         /* Keeps the poster's original proportions */
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.poster-grid {
+  display: grid;
+  /* Automatically fits as many 280px+ columns as will fit in the row */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px; /* Space between the posters */
+  max-width: 1100px; /* Keeps the grid from stretching too wide on large monitors */
+  margin: 0 auto; /* Centers the whole grid on the page */
+}
+
+.project-card {
+  text-align: center; /* Centers the title and description under each poster */
+}
+
+.poster-img {
+  width: 100%;          /* Fills the width of its grid column */
+  height: auto;         /* Keeps the poster's original proportions */
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+section.aboutme {
+    margin-top: 50px;
+}
+
+footer {
+    margin-top: 100px;
+    text-align: right;
+    font-size: 0.9rem;
+    color: #F75C46;
+}
+
+.site-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding: 2rem 1.5rem;
+}
+
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+
+.copyright {
+  margin: 0;
+  font-size: 0.875rem;
+  text-align: right;
+}
+
+.footer-logo {
+  display: block;
+  height: 250px;
+  width: auto;
+}
+
+
+.container {
+    border-bottom: 2px solid #1a1a1a;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.custom-icon { width: 18px; height: 18px; }
+
+
+.contact-image img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover; /* Crops the image cleanly without distortion */
+}
+
+/* Stack vertically on smaller mobile screens */
+@media (max-width: 600px) {
+  .contact-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.site-header nav {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.site-header a {
+  text-decoration: none;
+}
+
+
+
+
+
